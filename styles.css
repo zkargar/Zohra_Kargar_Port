@@ -1,0 +1,16 @@
+/* CSS by Zohra Kargar */
+/* Color Palette: 
+#FF6B6B (Coral), 
+#4ECDC4 (Turquoise), 
+#1A535C (Dark Teal), #
+F7FFF7 (Off White), 
+#FFE66D (Yellow) */
+
+/* Global (base) MOBILE FIRST */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #F7FFF7;
+    color: #1A535C;
+    margin: 0;
+    padding: 0;
+}
